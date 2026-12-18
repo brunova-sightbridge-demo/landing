@@ -1,0 +1,15 @@
+{
+  "bootstrap": "HEALTHY",
+  "enabled_at": 1797626521,
+  "id": "21693345-7793-4e80-a0f7-be584041b797",
+  "ledger_schema": 1,
+  "schema": 1,
+  "trust": "GENERATED",
+  "evidence": [
+    "README.md",
+    "AGENTS.md",
+    "package.json"
+  ],
+  "reviewed_at": "2026-12-18",
+  "reviewed_commit": "5a4a7b73e6f2c96116bdca8a5e4f435d292fbc38"
+}
